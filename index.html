@@ -16,7 +16,7 @@
   --ink:#3F355E; --muted:#7D7299; --line:#EDE6FA;
   --accent:#8E78F0; --accent-ink:#FFFFFF;
   --on-pastel:#3F355E;
-  --pink:#F7C6D9; --mint:#BDE8D6; --butter:#FBE7A6; --sky:#BFDDF5; --lilac:#D9CCF7; --peach:#FFD3B8;
+  --pink:#F7C6D9; --mint:#BDE8D6; --butter:#FBE7A6; --sky:#BFDDF5; --lilac:#D9CCF7; --peach:#FFD3B8; --sand:#F3DCC6; --leaf:#D3E6C4; --rose:#EBC9CF;
   --display:"Fredoka","Nunito","Varela Round",system-ui,sans-serif;
   --body:"Nunito Sans","Segoe UI",system-ui,-apple-system,sans-serif;
   --shadow:0 10px 30px rgba(142,120,240,.14);
@@ -318,6 +318,23 @@ const projects = [
     role:"Mapped the single sign-on journey, UX and UI design, front-end build",
     outcome:"Serves 9,372 employees across the region, with 32 services behind one sign-in",
     tags:["UX strategy","Personalization","Drag to reorder"] },
+  { title:"Services Portal, Aseer edition", repo:"aseer2-sso-portal", color:"var(--rose)",
+    text:"A second visual direction for the unified portal, drawn from Asiri triangle patterns, with five color themes named after Aseer’s nature, from jacaranda to juniper and fog.",
+    role:"Visual direction, theming system, UI design and front-end build",
+    outcome:"",
+    tags:["Visual direction","Theming","Cultural identity","Drag to reorder"] },
+  { title:"User Management System", repo:"user-management", color:"var(--sand)",
+    live:"https://bayanbb.github.io/user-management/ums-site/Ads.dc.html",
+    text:"The admin hub behind the portal: employees, roles and permissions for every system, the org structure, HR data sync, error logs and portal announcements, all in one Arabic-first interface.",
+    role:"Information architecture for a multi-role admin system, UI design and front-end build",
+    outcome:"",
+    tags:["Admin UX","Roles & permissions","Information architecture","RTL"] },
+  { title:"Asset Management System", repo:"asset-system", color:"var(--leaf)",
+    live:"https://bayanbb.github.io/asset-system/#dashboard",
+    text:"IT asset tracking for the municipality: register assets, take stock by warehouse, employee or department, handle returns, catch expiring warranties and export reports from a live dashboard.",
+    role:"Workflow and dashboard design, UI design and front-end build",
+    outcome:"",
+    tags:["Dashboard design","Workflow design","Data tables","Reporting"] },
   { title:"Facility Operations Platform", repo:"facility", color:"var(--mint)",
     text:"An operations hub for parks and public facilities: live KPIs, quick actions, and activity tracking for every site.",
     role:"Dashboard UX, data visualization, UI design and front-end build",
@@ -362,11 +379,11 @@ const feature = `<article class="feature">
     </div>
   </article>`;
 grid.innerHTML = feature + projects.map(p => {
-  const live = `https://bayanbb.github.io/${p.repo}/`;
+  const live = p.live || `https://bayanbb.github.io/${p.repo}/`;
   const code = `https://github.com/bayanbb/${p.repo}`;
   return `<article class="card">
     <a class="preview" href="${live}" target="_blank" rel="noopener" style="--pc:${p.color}" aria-label="Open the live ${p.title}">
-      <div class="chrome"><span></span><span></span><span></span><em>bayanbb.github.io/${p.repo}</em></div>
+      <div class="chrome"><span></span><span></span><span></span><em>${live.replace("https://","")}</em></div>
       <div class="frame"><iframe src="${live}" loading="lazy" tabindex="-1" aria-hidden="true" title="${p.title} preview"></iframe><span class="open">Open live demo</span></div>
     </a>
     <div class="body">
