@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Bayan · UI/UX & Web Designer</title>
-<meta name="description" content="Bayan is a UI/UX and web designer in Riyadh who turns complex systems into simple, beautiful digital experiences.">
+<meta name="description" content="Bayan is a UI/UX and web designer in Abha, Saudi Arabia, who designs government platforms and internal systems that feel simple in Arabic and English.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -88,6 +88,14 @@ nav ul a:hover{color:var(--ink);background:var(--tint)}
 .portrait .chip i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px;vertical-align:0}
 .c1{top:8%;left:-6%}.c2{bottom:14%;right:-6%}.c3{bottom:-2%;left:10%}
 
+/* Proof */
+.proof{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;list-style:none;margin:0 0 1.8em}
+@media (max-width:560px){.proof{grid-template-columns:1fr 1fr}}
+.proof li{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 14px}
+.proof b{display:block;font:600 1.2rem var(--display);line-height:1.15;white-space:nowrap}
+.proof span{display:block;font-size:.85rem;color:var(--muted);line-height:1.35;margin-top:4px}
+.hero p.lead{margin-bottom:1.2em}
+
 /* Work */
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:40px}
 @media (max-width:760px){.grid{grid-template-columns:1fr}}
@@ -106,6 +114,20 @@ nav ul a:hover{color:var(--ink);background:var(--tint)}
 .tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin-top:2px}
 .tags li{font:600 .8rem var(--body);padding:4px 10px;border-radius:999px;background:var(--tint);color:var(--ink)}
 .actions{display:flex;gap:10px;margin-top:auto;padding-top:10px}
+.meta{display:grid;gap:4px;font-size:.93rem;padding:12px 14px;border-radius:14px;background:var(--tint)}
+.meta strong{font-weight:700}
+.feature{grid-column:1/-1;display:grid;grid-template-columns:1.1fr .9fr;background:var(--surface);border:1px solid var(--line);border-radius:24px;overflow:hidden}
+@media (max-width:760px){.feature{grid-template-columns:1fr}}
+.feature .body{padding:30px 30px 28px;display:flex;flex-direction:column;gap:12px}
+.feature .badge{align-self:flex-start;font:600 .8rem var(--body);padding:4px 12px;border-radius:999px;background:var(--mint);color:var(--on-pastel)}
+.feature h3{font-size:1.8rem}
+.feature p{color:var(--muted)}
+.feature .stats{background:var(--lilac);color:var(--on-pastel);padding:30px;display:grid;gap:14px;align-content:center}
+.feature .stats div{background:rgba(255,255,255,.6);border-radius:16px;padding:14px 18px}
+.feature .stats b{display:block;font:600 1.7rem var(--display);line-height:1.1}
+.feature .stats span{font-size:.92rem}
+.kit .std{background:var(--tint);border-color:var(--accent)}
+.kit .std .tags li{background:var(--surface)}
 
 /* Play */
 .play{background:var(--tint)}
@@ -182,8 +204,14 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.92rem
     <div>
       <p class="hello">Hi, I’m</p>
       <h1 class="name"><span class="sel">Bayan<i class="h tl"></i><i class="h tr"></i><i class="h bl"></i><i class="h br"></i><span class="size">UI/UX Designer</span><svg class="cursor" viewBox="0 0 30 34" aria-hidden="true"><path d="M3 2v26l7-7 5 11 5-2-5-11h10z" fill="var(--ink)" stroke="var(--bg)" stroke-width="2.5" stroke-linejoin="round"/></svg></span></h1>
-      <p class="role">UI/UX & Web Designer in Riyadh</p>
-      <p class="lead">I turn complex systems into calm, clear interfaces, from the first Figma frame to a working web product. Arabic and English, dashboards and portals, every pixel considered.</p>
+      <p class="role">UI/UX & Web Designer in Abha, Saudi Arabia</p>
+      <p class="lead">I design Saudi government platforms and internal systems, turning complex services into calm, clear interfaces in Arabic and English, from the first Figma frame to a working web product.</p>
+      <ul class="proof" aria-label="Highlights">
+        <li><b>Low → High</b><span>DGA adoption in one month</span></li>
+        <li><b>+264%</b><span>portal visitors after redesign</span></li>
+        <li><b>28</b><span>internal systems designed</span></li>
+        <li><b>160+</b><span>pages, plus 3 mobile apps</span></li>
+      </ul>
       <div class="cta">
         <a class="btn" href="#work">See my work</a>
         <a class="btn ghost" href="#contact">Say hello</a>
@@ -203,7 +231,7 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.92rem
 <section id="work">
   <div class="wrap">
     <h2>Selected work</h2>
-    <p class="lead">Real products I designed and built. Every preview is the live site, so go ahead and open one.</p>
+    <p class="lead">Real products I designed and built for the public sector. Each card shows my role and the outcome, and every preview is a live demo you can open.</p>
     <div class="grid" id="projects"></div>
   </div>
 </section>
@@ -245,7 +273,7 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.92rem
       <li style="--sc:var(--butter)"><h3>Structure</h3><p>Map the journeys, roles, and information architecture before drawing a single screen.</p></li>
       <li style="--sc:var(--mint)"><h3>Design</h3><p>Build the interface in Figma on a consistent system of colors, type, and components.</p></li>
       <li style="--sc:var(--sky)"><h3>Build</h3><p>Turn the design into a responsive, working web product with HTML, CSS, and JavaScript.</p></li>
-      <li style="--sc:var(--lilac)"><h3>Refine</h3><p>Test with real users, listen closely, and iterate until it feels effortless.</p></li>
+      <li style="--sc:var(--lilac)"><h3>Refine</h3><p>Test with real users, run design QA with developers, and check every release against DGA and WCAG 2.1 AA.</p></li>
     </ol>
   </div>
 </section>
@@ -254,10 +282,12 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.92rem
   <div class="wrap">
     <h2>Toolkit</h2>
     <div class="kit">
-      <div><h3>Design & prototyping</h3><ul class="tags"><li>Figma</li><li>Design systems</li><li>Prototyping</li><li>Adobe Illustrator</li><li>Canva</li></ul></div>
+      <div class="std"><h3>Standards</h3><ul class="tags"><li>DGA Platforms Code</li><li>National Design System</li><li>WCAG 2.1 AA</li><li>Qiyas</li></ul></div>
+      <div><h3>UX research</h3><ul class="tags"><li>User interviews</li><li>Usability testing</li><li>Information architecture</li><li>User flows</li><li>Requirements analysis</li></ul></div>
+      <div><h3>Design & prototyping</h3><ul class="tags"><li>Figma</li><li>FigJam</li><li>Design systems</li><li>Prototyping</li><li>Maze</li><li>Adobe Illustrator</li><li>Canva</li></ul></div>
       <div><h3>Frontend</h3><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>RTL layouts</li></ul></div>
       <div><h3>Libraries & services</h3><ul class="tags"><li>Chart.js</li><li>Firebase</li><li>SheetJS</li><li>SortableJS</li><li>Lucide Icons</li></ul></div>
-      <div><h3>Workflow</h3><ul class="tags"><li>VS Code</li><li>Git & GitHub</li><li>GitHub Pages</li><li>Claude AI</li></ul></div>
+      <div><h3>Workflow</h3><ul class="tags"><li>Jira</li><li>Agile/Scrum</li><li>VS Code</li><li>Git & GitHub</li><li>GitHub Pages</li><li>Claude AI</li></ul></div>
     </div>
   </div>
 </section>
@@ -269,6 +299,7 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.92rem
       <p>I’m open to full-time roles and freelance projects. Tell me what you’re building and let’s design it together.</p>
       <div class="cta">
         <a class="btn" href="mailto:baynalhashim@gmail.com">Email me</a>
+        <a class="btn ghost" href="Bayan_Alhashim_CV.pdf" download>Download CV</a>
         <a class="btn ghost" href="https://www.linkedin.com/in/bayanalhashiim" target="_blank" rel="noopener">LinkedIn</a>
         <a class="btn ghost" href="https://github.com/bayanbb" target="_blank" rel="noopener">GitHub</a>
       </div>
@@ -277,32 +308,60 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.92rem
 </section>
 </main>
 
-<footer>Designed and built by Bayan in Riyadh ✦ 2026</footer>
+<footer>Designed and built by Bayan in Abha ✦ 2026</footer>
 
 <script>
 /* ---------- Projects ---------- */
 const projects = [
   { title:"Unified Services Portal", repo:"aseer-sso", color:"var(--pink)",
     text:"One sign-in for every service, with a personal “My Space” where people drag their most-used services into the order they want.",
+    role:"Mapped the single sign-on journey, UX and UI design, front-end build",
+    outcome:"Serves 9,372 employees across the region, with 32 services behind one sign-in",
     tags:["UX strategy","Personalization","Drag to reorder"] },
   { title:"Facility Operations Platform", repo:"facility", color:"var(--mint)",
     text:"An operations hub for parks and public facilities: live KPIs, quick actions, and activity tracking for every site.",
+    role:"Dashboard UX, data visualization, UI design and front-end build",
+    outcome:"",
     tags:["Dashboard design","Data visualization","Chart.js"] },
   { title:"Parking Permits System", repo:"-parking-permits", color:"var(--butter)",
     text:"The full permit journey in one product, from request and approval to sticker handover and one-click Excel reports.",
+    role:"Multi-role workflow design, UI design and front-end build",
+    outcome:"",
     tags:["Workflow design","Multi-role UX","Reporting"] },
   { title:"Strategic Performance Platform", repo:"Municipal-Creativity", color:"var(--sky)",
     text:"Leadership dashboards that track strategic indicators across departments so decisions can happen at a glance.",
+    role:"Gathered needs in employee meetings, reworked data presentation and navigation",
+    outcome:"",
     tags:["Executive dashboards","KPI design"] },
   { title:"Sharek Admin", repo:"sharek-admin", color:"var(--lilac)",
     text:"The control center for a community participation platform, with responses, designs, and recent activity in one view.",
+    role:"Admin UX, UI design and front-end build",
+    outcome:"",
     tags:["Admin UX","Data management"] },
   { title:"Workshop Board", repo:"systems-board", color:"var(--peach)",
     text:"A real-time collaborative board for running a systems-redesign workshop, with cards that sync live as people drag them.",
+    role:"Designed and built the board for a cross-team workshop",
+    outcome:"",
     tags:["Collaboration","Real-time","Firebase"] }
 ];
+/* Fill in "outcome" for each project when you have a result to share; empty ones are hidden. */
 const grid = document.getElementById("projects");
-grid.innerHTML = projects.map(p => {
+const feature = `<article class="feature">
+    <div class="body">
+      <span class="badge">Featured case</span>
+      <h3>Aseer Region Municipality portal</h3>
+      <p>The official portal at ars.gov.sa. I manage it end to end: requirements, UX and UI, content, testing and design QA, working with developers and DGA reviewers.</p>
+      <div class="meta"><span><strong>My role:</strong> Audit, full redesign of the homepage, service pages and navigation, Qiyas requirements, accessibility</span></div>
+      <ul class="tags"><li>DGA Platforms Code</li><li>Qiyas</li><li>WCAG 2.1 AA</li><li>Redesign</li></ul>
+      <div class="actions"><a class="btn sm" href="https://ars.gov.sa" target="_blank" rel="noopener">Visit ars.gov.sa</a></div>
+    </div>
+    <div class="stats" aria-label="Results">
+      <div><b>Low → High</b><span>DGA Platforms Code adoption within one month</span></div>
+      <div><b>+264%</b><span>visitors in the quarter after relaunch (16,096 to 58,627)</span></div>
+      <div><b>+77%</b><span>likes on service pages (3,414 to 6,050)</span></div>
+    </div>
+  </article>`;
+grid.innerHTML = feature + projects.map(p => {
   const live = `https://bayanbb.github.io/${p.repo}/`;
   const code = `https://github.com/bayanbb/${p.repo}`;
   return `<article class="card">
@@ -313,6 +372,7 @@ grid.innerHTML = projects.map(p => {
     <div class="body">
       <h3>${p.title}</h3>
       <p>${p.text}</p>
+      <div class="meta"><span><strong>My role:</strong> ${p.role}</span>${p.outcome ? `<span><strong>Outcome:</strong> ${p.outcome}</span>` : ""}</div>
       <ul class="tags">${p.tags.map(t => `<li>${t}</li>`).join("")}</ul>
       <div class="actions">
         <a class="btn sm" href="${live}" target="_blank" rel="noopener">Live demo</a>
