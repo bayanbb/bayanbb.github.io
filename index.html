@@ -114,6 +114,8 @@ nav ul a:hover{color:var(--ink);background:var(--tint)}
 .tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin-top:2px}
 .tags li{font:600 .8rem var(--body);padding:4px 10px;border-radius:999px;background:var(--tint);color:var(--ink)}
 .actions{display:flex;gap:10px;margin-top:auto;padding-top:10px}
+.more-note{margin:36px auto 0;text-align:center}
+.more-note a{color:var(--accent);font-weight:600}
 .meta{display:grid;gap:4px;font-size:.93rem;padding:12px 14px;border-radius:14px;background:var(--tint)}
 .meta strong{font-weight:700}
 .feature{grid-column:1/-1;display:grid;grid-template-columns:1.1fr .9fr;background:var(--surface);border:1px solid var(--line);border-radius:24px;overflow:hidden}
@@ -231,8 +233,9 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.92rem
 <section id="work">
   <div class="wrap">
     <h2>Selected work</h2>
-    <p class="lead">Real products I designed and built for the public sector. Each card shows my role and the outcome, and every preview is a live demo you can open.</p>
+    <p class="lead">These are some of my projects, not the full list. Many of the 28 systems I’ve designed are internal and can’t be shared publicly, so this is a selection I can show. Each card shows my role, and every preview is a live demo you can open.</p>
     <div class="grid" id="projects"></div>
+    <p class="lead more-note">More work, including internal systems, is available on request. <a href="#contact">Get in touch</a></p>
   </div>
 </section>
 
@@ -313,16 +316,11 @@ footer{padding:36px 0 48px;text-align:center;color:var(--muted);font-size:.92rem
 <script>
 /* ---------- Projects ---------- */
 const projects = [
-  { title:"Unified Services Portal", repo:"aseer-sso", color:"var(--pink)",
-    text:"One sign-in for every service, with a personal “My Space” where people drag their most-used services into the order they want.",
-    role:"Mapped the single sign-on journey, UX and UI design, front-end build",
+  { title:"Unified Services Portal", repo:"aseer2-sso-portal", color:"var(--rose)",
+    text:"One sign-in for every service, with a personal “My Space” where people drag their most-used services into order. The look draws on Asiri triangle patterns, with five color themes named after Aseer’s nature.",
+    role:"Mapped the single sign-on journey, UX and UI design, theming system, front-end build",
     outcome:"Serves 9,372 employees across the region, with 32 services behind one sign-in",
-    tags:["UX strategy","Personalization","Drag to reorder"] },
-  { title:"Services Portal, Aseer edition", repo:"aseer2-sso-portal", color:"var(--rose)",
-    text:"A second visual direction for the unified portal, drawn from Asiri triangle patterns, with five color themes named after Aseer’s nature, from jacaranda to juniper and fog.",
-    role:"Visual direction, theming system, UI design and front-end build",
-    outcome:"",
-    tags:["Visual direction","Theming","Cultural identity","Drag to reorder"] },
+    tags:["UX strategy","Personalization","Theming","Cultural identity"] },
   { title:"User Management System", repo:"user-management", color:"var(--sand)",
     live:"https://bayanbb.github.io/user-management/ums-site/Ads.dc.html",
     text:"The admin hub behind the portal: employees, roles and permissions for every system, the org structure, HR data sync, error logs and portal announcements, all in one Arabic-first interface.",
