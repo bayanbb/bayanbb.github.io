@@ -45,7 +45,7 @@ nav ul a{display:block;padding:10px 14px;text-decoration:none;border-radius:99px
 @media(max-width:820px){nav ul{display:none}.lang{margin-inline-start:auto}}
 </style>
 <nav><div class="wrap">
-  <a class="logo" href="#top"><img src="assets/bayan-avatar.jpg" alt=""><span data-t="brand">بيان</span></a>
+  <a class="logo" href="#top"><img src="bayan-avatar.jpg" alt=""><span data-t="brand">بيان</span></a>
   <ul><li><a href="#work" data-t="t0">الأعمال</a></li><li><a href="#process" data-t="t1">طريقتي</a></li><li><a href="#experience" data-t="t2">الخبرات</a></li><li><a href="#contact" data-t="t3">تواصل</a></li></ul>
   <button class="lang" id="lang" aria-label="Switch language">EN</button>
   <details class="cv"><summary class="btn" data-t="cv">السيرة الذاتية</summary><div>
@@ -101,13 +101,13 @@ nav ul a{display:block;padding:10px 14px;text-decoration:none;border-radius:99px
 @media(max-width:760px){.proof{grid-template-columns:repeat(2,minmax(0,1fr))}.proof div{border:0;padding-inline-start:0}.stage .tab{display:none}}
 </style>
 <header class="hero wrap" id="top">
-  <div class="avail"><img src="assets/bayan-avatar.jpg" alt=""><i></i><span data-t="x0">متاحة لفرص جديدة</span></div>
+  <div class="avail"><img src="bayan-avatar.jpg" alt=""><i></i><span data-t="x0">متاحة لفرص جديدة</span></div>
   <h1><span class="h" data-t="t5">أصمّم الواجهة،</span> <span class="h" data-t="t6">أختبرها،</span> <span data-t="t7">وأطوّرها إصدارًا بعد إصدار.</span></h1>
   <p class="lead" data-t="t8">أنا بيان آل هاشم، مصممة UI/UX من عسير بخبرة أكثر من سنتين في تصميم البوابات الحكومية والأنظمة المؤسسية وتطبيقات الجوال. أتخصص في الواجهات ثنائية اللغة (عربي/إنجليزي)، وأنظمة التصميم المتوافقة مع معايير هيئة الحكومة الرقمية، وإمكانية الوصول WCAG 2.1 AA.</p>
   <div class="cta"><a class="btn" href="#work" data-t="t9">شاهد أعمالي</a><a class="btn ghost" href="#contact" data-t="t10">تواصل معي</a></div>
   <div class="stage">
-    <div class="lap shadow"><div class="scr"><div><img src="assets/asset.jpg" alt="Asset management dashboard"></div></div><div class="base"></div></div>
-    <div class="tab shadow"><div><img src="assets/strategy.jpg" alt="Strategic performance dashboard"></div></div>
+    <div class="lap shadow"><div class="scr"><div><img src="asset.jpg" alt="Asset management dashboard"></div></div><div class="base"></div></div>
+    <div class="tab shadow"><div><img src="strategy.jpg" alt="Strategic performance dashboard"></div></div>
     <div id="heroPh"></div>
   </div>
   <div class="proof">
@@ -144,7 +144,7 @@ nav ul a{display:block;padding:10px 14px;text-decoration:none;border-radius:99px
       </div>
       <a class="btn" href="https://ars.gov.sa/ar" target="_blank" rel="noopener"><span data-t="t33">زيارة موقع الأمانة</span> ↗</a>
     </div>
-    <div class="lap auto"><div class="scr"><div><img src="assets/ars_full.webp" alt="Aseer Region Municipality portal, full homepage"></div></div><div class="base"></div></div>
+    <div class="lap auto"><div class="scr"><div><img src="ars_full.webp" alt="Aseer Region Municipality portal, full homepage"></div></div><div class="base"></div></div>
   </div>
 </section>
 
@@ -317,16 +317,16 @@ const P=[
 const LOGOS=[["logo_raseen","t93"],["logo_legal","t92"],["logo_parking","t73"],["logo_asset","t94"],["logo_users","t95"],["logo_email","t97"],["logo_system",""]];
 const CATS=[["all","t16"],["web","t17"],["sys","t18"],["app","t19"]];
 const tg=x=>/^[tfx]\d+$/.test(x)?t(x):x;
-const lap=(src,alt,c="")=>`<div class="lap shadow ${c}"><div class="scr"><div><img src="assets/${src}" alt="${esc(alt)}"></div></div><div class="base"></div></div>`;
-const tab=(src,alt)=>`<div class="tab shadow"><div><img src="assets/${src}" alt="${esc(alt)}"></div></div>`;
+const lap=(src,alt,c="")=>`<div class="lap shadow ${c}"><div class="scr"><div><img src="${src}" alt="${esc(alt)}"></div></div><div class="base"></div></div>`;
+const tab=(src,alt)=>`<div class="tab shadow"><div><img src="${src}" alt="${esc(alt)}"></div></div>`;
 const SB=`<div class="sb"><b>9:41</b><svg viewBox="0 0 64 12" aria-hidden="true"><g fill="#111"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/><path d="M30 3.2a10 10 0 0 1 13 0l-1.6 1.7a7.6 7.6 0 0 0-9.8 0zM32.6 6a6.2 6.2 0 0 1 7.8 0l-1.7 1.8a3.8 3.8 0 0 0-4.4 0zM36.5 11.5l-2-2a2.6 2.6 0 0 1 4 0z"/><rect x="47" y="1" width="15" height="10" rx="3" fill="none" stroke="#111" stroke-opacity=".45"/><rect x="48.6" y="2.6" width="11.8" height="6.8" rx="1.8"/><rect x="62.6" y="4" width="1.4" height="4" rx=".7" fill-opacity=".45"/></g></svg></div>`;
-const ph=(src,alt,raw)=>`<div class="ph shadow${raw?" raw":""}"><i class="ab"></i><i class="vu"></i><i class="vd"></i><i class="pw"></i><div class="fr"><div class="bz"><div class="s"><span class="di"></span>${raw?"":SB}<img src="assets/${src}" alt="${esc(alt)}"></div></div></div></div>`;
+const ph=(src,alt,raw)=>`<div class="ph shadow${raw?" raw":""}"><i class="ab"></i><i class="vu"></i><i class="vd"></i><i class="pw"></i><div class="fr"><div class="bz"><div class="s"><span class="di"></span>${raw?"":SB}<img src="${src}" alt="${esc(alt)}"></div></div></div></div>`;
 const scene=p=>{const a=t(p.title);switch(p.lay){
  case"scroll":return lap(p.img,a,"scroll");case"lap":return lap(p.img,a);case"tab":return tab(p.img,a);
  case"mix":return lap(p.img,a)+ph(p.ph,a);case"tp":return tab(p.img,a)+ph(p.ph,a);
  case"ph3":case"ph2":return `<div class="row">${p.phs.map(s=>ph(s+".webp",a,1)).join("")}</div>`;
- case"img":return `<img class="desk" src="assets/qimam_desk.webp" alt="${esc(a)}"><img class="mob" src="assets/qimam_phone.webp" alt="">`;
- case"logos":return `<div class="lg">${LOGOS.slice(0,6).map(l=>`<img src="assets/${l[0]}.webp" alt="${esc(l[1]?t(l[1]):"")}">`).join("")}</div>`;
+ case"img":return `<img class="desk" src="qimam_desk.webp" alt="${esc(a)}"><img class="mob" src="qimam_phone.webp" alt="">`;
+ case"logos":return `<div class="lg">${LOGOS.slice(0,6).map(l=>`<img src="${l[0]}.webp" alt="${esc(l[1]?t(l[1]):"")}">`).join("")}</div>`;
  case"pres":return `<div class="deck"><div class="sl"></div><div class="sl"></div><div class="sl"><div><b></b><b></b></div><div class="bars"><i style="height:40%"></i><i style="height:65%"></i><i style="height:52%"></i><i style="height:88%"></i></div></div></div>`;}};
 const live=p=>p.links[0]?.[1];
 let cur="all";
@@ -353,7 +353,7 @@ const dlg=document.getElementById("dlg"),db=document.getElementById("dbody");
 const open=id=>{const p=P.find(x=>x.id===id);if(!p)return;const a=t(p.title);
  let pic;
  if(p.big||p.lay==="scroll")pic=lap(p.big||p.img,a,"auto");
- else if(p.lay==="logos")pic=`<div class="lgs">${LOGOS.map(l=>`<figure><img src="assets/${l[0]}.webp" alt="${esc(l[1]?t(l[1]):"")}">${l[1]?`<figcaption>${esc(t(l[1]))}</figcaption>`:""}</figure>`).join("")}</div>`;
+ else if(p.lay==="logos")pic=`<div class="lgs">${LOGOS.map(l=>`<figure><img src="${l[0]}.webp" alt="${esc(l[1]?t(l[1]):"")}">${l[1]?`<figcaption>${esc(t(l[1]))}</figcaption>`:""}</figure>`).join("")}</div>`;
  else pic=`<div class="c-${p.lay}" style="position:relative;aspect-ratio:${p.lay.startsWith("ph")?"16/9":"4/3"};display:grid;place-items:center;width:min(820px,100%)">${scene(p)}</div>`;
  db.innerHTML=`<div class="top" style="--f:${p.f}">${pic}</div><div class="body"><div><p class="kick">${esc(t(p.kick))}</p><h3 id="dt">${esc(a)}</h3><p>${esc(t(p.desc))}</p>
   ${p.pts.length?`<ul class="pts">${p.pts.map(k=>`<li>${esc(t(k))}</li>`).join("")}</ul>`:""}
